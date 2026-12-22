@@ -134,7 +134,9 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
-<img width="1920" height="1080" alt="EXPERIMENT 2" src="https://github.com/user-attachments/assets/6949e48b-8e47-4953-a317-54316de1fd99" />
+
+<img width="1060" height="552" alt="Screenshot 2026-12-22 134310" src="https://github.com/user-attachments/assets/9b08caf6-73ad-416b-b51a-14ddca4b6a7a" />
+
 
 
 # Viva-Voce Questions
